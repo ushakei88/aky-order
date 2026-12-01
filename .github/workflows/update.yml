@@ -1,10 +1,6 @@
 name: 재고 메일 가져오기 + 대시보드 갱신
 on:
-  schedule:
-    - cron: "40 0 * * *"     # 매일 09:40 (한국시간) — SCM 전일 마감 재고 메일(09:30경 도착)
-  push:
-    paths: ["inputs/**.enc", "inputs/r1/**", "master.csv", "build.py", "returns_build.py", "index.html"]
-  workflow_dispatch:
+  workflow_dispatch:   # 2026-12-01 회사 계정(구글 앱스스크립트)으로 이전 — 자동 실행 끔
 permissions:
   contents: write
 concurrency: { group: dashboard, cancel-in-progress: false }

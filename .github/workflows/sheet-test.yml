@@ -1,8 +1,6 @@
 name: 손익 시트 연결 확인
 on:
-  push:
-    paths: ["pnl/sheet_test.py"]
-  workflow_dispatch:
+  workflow_dispatch:   # 2026-12-01 회사 계정(구글 앱스스크립트)으로 이전 — 자동 실행 끔
 jobs:
   test:
     runs-on: ubuntu-latest
